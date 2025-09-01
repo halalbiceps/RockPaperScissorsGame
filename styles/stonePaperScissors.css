@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300&display=swap');
+
+body{
+  background-color:rgb(97, 42, 42) ;
+}
+.container1{
+  font-family: Inter;
+  margin-bottom: 20px;
+  border:none;
+  width:90% ;
+  max-width: 700px;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  margin-top: 30px;
+  padding: 5px;
+  background-color:white;
+  border-radius: 10px;
+  box-shadow: 1px 1px 10px 10px rgb(73, 27, 27);
+  min-height: 30vh;
+}
+h1{
+  font-size: clamp(24px, 5vw, 48px);
+  margin-top: 20px;
+  text-align: center;
+  font-family: Inter;
+  color: white;
+}
+
+.rock, .paper, .scissors{
+  flex: 1 1 30%;
+  max-width:200px;
+  aspect-ratio: 1/1;/* maintain perfect circle */
+  margin:10px;
+  border-radius: 50%;/* perfect circle */
+  background-color: white;
+  border: none;
+  min-width: 80px;
+}
+.rock:hover, .paper:hover, .scissors:hover{
+  box-shadow: 1px 1px 10px 10px hsl(0, 2%, 80%);
+  border: none;
+  cursor: pointer;
+}
+.paper-img, .scissors-img, .rock-img{
+  width: 70%;
+  height: 70%;
+  max-width: 150px;
+  max-height: 150px;
+  align-items: center;
+  object-fit: contain;
+  vertical-align: middle;
+}
+
+.div-3{
+  margin-top: 40px;
+  width: 420px;
+  height: 300px;
+  color: aliceblue;
+  margin: auto;
+  align-items: center;
+ 
+}
+ .js-result ,.js-moves, .js-score{
+  font-size: 20px;
+  text-align: center;
+  align-items: center;
+  font-family: Inter;
+}
+.js-moves{
+  font-size: 16px;
+  white-space: nowrap;
+}
+.btn-div{
+  margin: auto;
+  width: 350px;
+  display: flex;
+  justify-content: space-between;
+}
+button.js-reset, .auto-play{
+  width: 150px;
+  height: 50px;
+  
+  font-size: larger;
+  font-family: Inter;
+  background-color: rgb(186, 141, 220);
+  color:rgb(73, 27, 27);
+  border-radius: 5px;
+  border: none;
+  box-shadow: 1px 1px 20px 8px rgb(73, 27, 27);
+  margin-top: 10px;
+  display: inline;
+}
+button.js-reset:hover, .auto-play:hover{
+  background-color: rgb(162, 113, 199);
+  cursor: pointer;
+}
+.move-img{
+  height: 100px;
+  margin-left: 30px;
+}
+.move-imgs{
+  display: flex;
+  width: 300px;
+  height: 100px;
+  justify-content: center;
+  margin: auto; 
+  
+}
